@@ -1,4 +1,5 @@
 import React from "react";
+import StayConnected from "~/components/StayConnected";
 
 export function meta() {
     return [
@@ -15,6 +16,10 @@ export default function Home() {
     return (
         <>
             <h1>Campus & Community Coalition</h1>
+
+            <div className="my-10">
+                <StayConnected />
+            </div>
         </>
     );
 }

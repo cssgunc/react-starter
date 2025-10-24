@@ -5,6 +5,16 @@ import pluginReact from "eslint-plugin-react";
 import { defineConfig } from "eslint/config";
 
 export default defineConfig([
+    {
+        ignores: [
+            "dist/",
+            "build/",
+            "node_modules/",
+            "public/build/",
+            "*.min.js",
+        ],
+    },
+
     // Base configuration for all relevant files
     {
         files: ["**/*.{js,mjs,cjs,ts,mts,cts,jsx,tsx}"],
