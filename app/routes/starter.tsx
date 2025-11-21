@@ -1,15 +1,5 @@
 import React from "react";
-import {
-    SiVite,
-    SiReact,
-    SiTypescript,
-    SiDocker,
-    SiEslint,
-    SiPrettier,
-    SiTailwindcss,
-    SiReactrouter,
-} from "react-icons/si";
-import { VscExtensions } from "react-icons/vsc";
+import Header from "~/components/header";
 
 export function meta() {
     return [
@@ -23,244 +13,65 @@ export function meta() {
 }
 
 export default function Home() {
-    const features = [
-        {
-            icon: SiVite,
-            name: "Vite",
-            description: "Lightning fast build tool and dev server",
-            color: "#646CFF",
-        },
-        {
-            icon: SiReact,
-            name: "React 18",
-            description: "Latest React with concurrent features",
-            color: "#61DAFB",
-        },
-        {
-            icon: SiTypescript,
-            name: "TypeScript",
-            description: "Type-safe JavaScript development",
-            color: "#3178C6",
-        },
-        {
-            icon: SiDocker,
-            name: "Docker",
-            description: "Containerized development and deployment",
-            color: "#2496ED",
-        },
-        {
-            icon: SiEslint,
-            name: "ESLint",
-            description: "Code linting and quality enforcement",
-            color: "#4B32C3",
-        },
-        {
-            icon: SiPrettier,
-            name: "Prettier",
-            description: "Automatic code formatting",
-            color: "#F7B93E",
-        },
-        {
-            icon: SiTailwindcss,
-            name: "Tailwind CSS",
-            description: "Utility-first CSS framework",
-            color: "#06B6D4",
-        },
-        {
-            icon: SiReactrouter,
-            name: "React Router",
-            description: "Modern routing for React applications",
-            color: "#CA4245",
-        },
-        {
-            icon: VscExtensions,
-            name: "VS Code Extensions",
-            description: "Pre-configured development extensions",
-            color: "#007ACC",
-        },
-    ];
-
     return (
-        <div
-            style={{
-                fontFamily: "system-ui, sans-serif",
-                lineHeight: "1.6",
-                minHeight: "100vh",
-                background:
-                    "linear-gradient(135deg, #f0fdf4 0%, #dcfce7 50%, #bbf7d0 100%)",
-                padding: "2rem",
-                display: "flex",
-                flexDirection: "column",
-                alignItems: "center",
-                justifyContent: "center",
-            }}
-        >
-            {/* Header Section */}
-            <header style={{ textAlign: "center", marginBottom: "3rem" }}>
-                <div
-                    style={{
-                        display: "flex",
-                        justifyContent: "center",
-                        alignItems: "center",
-                        marginBottom: "2rem",
-                    }}
-                >
-                    <img
-                        src="/cssglogo.svg"
-                        alt="Starter Template Logo"
-                        style={{
-                            maxWidth: "300px",
-                            width: "100%",
-                            height: "auto",
-                            display: "block",
-                            filter: "drop-shadow(0 4px 12px rgba(0,0,0,0.15))",
-                        }}
-                    />
-                </div>
-                <h1
-                    style={{
-                        fontSize: "3.5rem",
-                        margin: "0 0 1rem 0",
-                        color: "#065f46",
-                        fontWeight: "800",
-                    }}
-                >
-                    Vite + React Starter
-                </h1>
-                <p
-                    style={{
-                        fontSize: "1.3rem",
-                        color: "#047857",
-                        maxWidth: "600px",
-                        margin: "0 auto",
-                    }}
-                >
-                    A modern, production-ready template with all the tools you
-                    need to build amazing React applications
-                </p>
-            </header>
+        <>
+            <Header />
+            <div className="w-full h-48 bg-[#D3D3D3] flex items-center justify-evenly text-black">
+                <div>Placeholder</div>
+                <div>Placeholder</div>
+                <div>Placeholder</div>
+                <div>Placeholder</div>
+            </div>
+            <div className="flex flex-col items-center space-y-16 my-12 w-full">
+                <div className="flex items-stretch w-full h-[360px]">
+                    <div className="w-[2.5%]"></div>
+                    <div className="w-[30%] bg-[#D3D3D3] flex items-center justify-center rounded-md">
+                        <span className="text-gray-700 text-lg text-center">
+                            Image
+                        </span>
+                    </div>
+                    <div className="w-[5%]"></div>
 
-            {/* Features Grid */}
-            <section
-                style={{
-                    maxWidth: "1000px",
-                    width: "100%",
-                    display: "grid",
-                    gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
-                    gap: "1.5rem",
-                    marginBottom: "3rem",
-                }}
-            >
-                {features.map((feature, index) => {
-                    const IconComponent = feature.icon;
-                    return (
-                        <div
-                            key={index}
-                            style={{
-                                background: "white",
-                                padding: "2rem",
-                                borderRadius: "12px",
-                                boxShadow:
-                                    "0 4px 6px rgba(5, 150, 105, 0.15), 0 1px 3px rgba(5, 150, 105, 0.1)",
-                                border: "1px solid rgba(16, 185, 129, 0.2)",
-                                transition: "transform 0.2s, box-shadow 0.2s",
-                                cursor: "default",
-                            }}
-                            onMouseOver={(e) => {
-                                e.currentTarget.style.transform =
-                                    "translateY(-2px)";
-                                e.currentTarget.style.boxShadow =
-                                    "0 8px 25px rgba(5, 150, 105, 0.25), 0 4px 10px rgba(5, 150, 105, 0.15)";
-                            }}
-                            onMouseOut={(e) => {
-                                e.currentTarget.style.transform =
-                                    "translateY(0)";
-                                e.currentTarget.style.boxShadow =
-                                    "0 4px 6px rgba(5, 150, 105, 0.15), 0 1px 3px rgba(5, 150, 105, 0.1)";
-                            }}
-                        >
-                            <div
-                                style={{
-                                    fontSize: "2.5rem",
-                                    marginBottom: "1rem",
-                                    color: feature.color,
-                                }}
-                            >
-                                <IconComponent />
-                            </div>
-                            <h3
-                                style={{
-                                    fontSize: "1.3rem",
-                                    fontWeight: "600",
-                                    color: "#065f46",
-                                    margin: "0 0 0.5rem 0",
-                                }}
-                            >
-                                {feature.name}
-                            </h3>
-                            <p
-                                style={{
-                                    color: "#047857",
-                                    fontSize: "0.95rem",
-                                    margin: "0",
-                                    lineHeight: "1.5",
-                                }}
-                            >
-                                {feature.description}
-                            </p>
+                    <div className="w-[60%] bg-[#F7C024] text-white p-10 flex flex-col justify-between rounded-lg">
+                        <h2 className="text-right text-2xl font-semibold">
+                            Our Mission
+                        </h2>
+                        <p className="text-center mt-6">
+                            To promote a place where all people thrive, the CCC
+                            works in partnership across the community to reduce
+                            the harms associated with high-risk drinking.
+                        </p>
+                        <div className="text-right mt-6">
+                            <div className="w-12 h-12 bg-white rounded-md inline-block"></div>
                         </div>
-                    );
-                })}
-            </section>
-
-            {/* Getting Started */}
-            <section
-                style={{
-                    textAlign: "center",
-                    background: "white",
-                    padding: "2.5rem",
-                    borderRadius: "16px",
-                    boxShadow: "0 10px 40px rgba(5, 150, 105, 0.2)",
-                    border: "1px solid rgba(16, 185, 129, 0.3)",
-                    maxWidth: "600px",
-                    width: "100%",
-                }}
-            >
-                <h2
-                    style={{
-                        fontSize: "2rem",
-                        color: "#065f46",
-                        marginBottom: "1rem",
-                        fontWeight: "700",
-                    }}
-                >
-                    Ready to Start Building?
-                </h2>
-                <p
-                    style={{
-                        color: "#047857",
-                        fontSize: "1.1rem",
-                        marginBottom: "2rem",
-                        lineHeight: "1.6",
-                    }}
-                >
-                    This template includes everything you need for modern React
-                    development. Just clone, install, and start coding!
-                </p>
-                <div
-                    style={{
-                        background: "#f0fdf4",
-                        padding: "1rem",
-                        borderRadius: "8px",
-                        fontFamily: "monospace",
-                        fontSize: "0.9rem",
-                        color: "#065f46",
-                        border: "1px solid #bbf7d0",
-                    }}
-                >
-                    npm install && npm run dev
+                    </div>
+                    <div className="w-[2.5%]"></div>
                 </div>
-            </section>
-        </div>
+                <div className="flex items-stretch w-full h-[360px]">
+                    <div className="w-[2.5%]"></div>
+                    <div className="w-[60%] bg-[#6A9F26] text-white p-10 flex flex-col justify-between rounded-lg">
+                        <h2 className="text-left text-2xl font-semibold">
+                            Our Vision
+                        </h2>
+                        <p className="text-center mt-6">
+                            We envision a community–University, Downtown
+                            district, and neighborhoods–that can thrive socially
+                            and economically while promoting health and
+                            wellbeing for all.
+                        </p>
+                        <div className="text-left mt-6">
+                            <div className="w-12 h-12 bg-white rounded-md inline-block"></div>
+                        </div>
+                    </div>
+                    <div className="w-[5%]"></div>
+                    <div className="w-[30%] bg-[#D3D3D3] flex items-center justify-center rounded-md">
+                        <span className="text-gray-700 text-lg text-center">
+                            Image
+                        </span>
+                    </div>
+                    <div className="w-[2.5%]"></div>
+                </div>
+            </div>
+        </>
     );
 }
